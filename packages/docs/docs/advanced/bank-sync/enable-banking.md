@@ -18,9 +18,11 @@ To set up Enable Banking, start by creating and signing in to your account: http
 ```text
   Application Name: Actualbudget
   Allowed redirect URLs: https://actualbudget.example.com/enablebanking/auth_callback
+  Privacy URL: https://actualbudget.org/docs/privacy-policy
+  Terms URL: https://actualbudget.org/docs/privacy-policy
 ```
 
-- If you fill in the privacy policy and terms of service links, write them out in full, starting with `https://`. Users have reported an "Invalid URL" error from Enable Banking when that prefix is missing.
+- Enable Banking requires a privacy policy link and a terms of service link. The application is only for your own use, so you can enter the link to Actual's privacy policy in both fields, as shown above. Write the links out in full, starting with `https://`. Users have reported an "Invalid URL" error from Enable Banking when that prefix is missing.
 - Press **Register**
 
 2. Link the accounts you want in the Enable Banking interface. If you don't you won't see a list of banks or list of accounts in Actual Budget later on.
